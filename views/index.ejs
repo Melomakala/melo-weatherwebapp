@@ -1,0 +1,31 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="/style/styles.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.2/css/all.min.css"
+        integrity="sha512-Evv84Mr4kqVGRNSgIGL/F/aIDqQb7xQ2vcrdIwxfjThSH8CSR7PBEakCr51Ck+w+/U6swU2Im1vVX0SVk9ABhg=="
+        crossorigin="anonymous" referrerpolicy="no-referrer" />
+    <title>BroWeatherApp</title>
+</head>
+
+<body class="bg-gray-100/70 font-sans">
+    <div class="lg:mx-70 sm:mx-auto h-dvh flex justify-center items-center">
+        <div class="w-full shadow-xl rounded-xl bg-white h-auto flex flex-col">
+            <!-- logo and search -->
+            <div class="h-full flex flex-col px-10 py-4 rounded-s-2xl">
+                <%- include('partials/logo.ejs'); %>
+                <%- include('partials/search-input.ejs'); %>
+            </div>
+            <!-- main >weatherinfo/history/hone -->
+            <div class="h-full w-full rounded-e-2xl flex flex-col p-2">
+                <%- include('partials/weather-info.ejs') %>
+            </div>
+        </div>
+    </div>
+    <script src="/js/script.js"></script>
+</body>
+
+</html>

@@ -1,0 +1,4 @@
+@import "tailwindcss";
+/* 
+npx @tailwindcss/cli -i ./public/style/input.css -o ./public/style/styles.css --watch 
+*/
